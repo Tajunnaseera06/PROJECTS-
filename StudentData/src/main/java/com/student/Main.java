@@ -37,7 +37,7 @@ public class  Main {
                                     case 3:
                                         int studentRegno = InputUtil.acceptstudentRegnoToOperate(sc);
                                         String Name = InputUtil.acceptStudentDetailsToUpdate(sc);
-                                        ownerService.updateStudentDetails(studentRegno, Name);
+                                        studentService.updateStudentDetails(studentRegno, Name);
                                         System.out.println("Student details have been updated successfully.");
                                         break;
                                     case 4:
